@@ -2,7 +2,8 @@ DCIT 201 Assignment 1 – Object-Oriented Programming in Java
 
 Name: Obey Kian Billma Nana Agyekumwaa
 Student ID: 22465364
-GitHub Repository: [Paste your public repository link here]
+GitHub Repository: https://github.com/billma112/DCIT201-Assignment1-Java-22465364
+
 
 Question 1: Encapsulation – Mobile Money Wallet
 
